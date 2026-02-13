@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: url(/Business/assets/bg-content.gif) repeat;
+      /* background: url(/assets/baground.jpg) repeat; */
+      font-family: Arial, sans-serif;
+    }
+
+    /* Header */
+    #header {
+      background-color: #062936;
+      padding: 50px 20px;
+      padding-left: 140px;
+    }
+
+    /* Logo */
+    #logo img {
+      max-width: 100%;
+      height: auto;
+    }
+
+    /* Container for page content */
+    .container {
+      width: 1000px;
+      margin: -20px auto 0; /* Overlaps header slightly */
+    }
+
+    /* Navigation Bar */
+    .mid-nav {
+      background-color: #dcdcdc;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      border-top-left-radius: 8px;
+      border-bottom-left-radius: 8px;
+    }
+
+    .mid-nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .mid-nav li {
+      flex: 1;
+      text-align: center;
+    }
+
+    .mid-nav a {
+      display: block;
+      padding: 5px;
+      margin: 5px 20px 5px 5px;
+      text-decoration: none;
+      color: #002d3d;
+      font-weight: 700;
+      border: 2px solid transparent;
+      border-radius: 8px;
+      transition: background-color 0.3s;
+    }
+
+    .mid-nav a:hover,
+    .mid-nav a.active {
+      background-color: #c5d6e0;
+    }
+
+    /* Main Content Box */
+    #box {
+      background-color: white;
+      width: 990px;
+      height: 650px;
+      margin: 20px auto 50px;
+      border-radius: 8px;
+    }
+
+    /* About Section */
+    .about {
+      padding: 25px;
+    }
+
+    .about h2 {
+      margin-bottom: 15px;
+    }
+
+    .about p {
+      text-align: justify;
+      font-size: 15px;
+      color: rgb(32, 32, 32);
+      margin-bottom: 20px;
+    }
+
+    .about ul {
+      padding: 0 25px;
+      margin-top: 10px;
+    }
+
+    .about ul li {
+      margin-bottom: 15px;
+      font-size: 15px;
+      color: rgb(32, 32, 32);
+      list-style-type: disc;
+      padding-left: 10px;
+      text-align: justify;
+    }
+
+    .about ul li strong {
+      color: #062936;
+      font-weight: bold;
+      font-size: 17px;
+    }
+
+    .about .foot h2 {
+      text-align: center;
+      margin-top: 80px;
+      font-size: 18px;
+      color: #062936;
+    }
+
+    /* Footer Section */
+    #footer {
+      background-color: #022c3d;
+      padding: 30px 0;
+      color: #ccc;
+      font-size: 14px;
+    }
+
+    .footer-container {
+      width: 960px;
+      margin: auto;
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .footer-column h4 {
+      margin-bottom: 10px;
+      color: #ffffff;
+    }
+
+    .footer-column p {
+      margin-bottom: 8px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header id="header">
+    <a href="#" id="logo"><img src="/Business/assets/logo.jpg" alt="LOGO" /></a>
+  </header>
+
+  <!-- Navigation -->
+  <div class="container">
+    <nav class="mid-nav">
+      <ul>
+        <li><a href="business.html">Home</a></li>
+        <li><a class="active" href="#">About us</a></li>
+        <li><a href="Services.html">Services</a></li>
+        <li><a href="ConnectWithUs.html">Connect With Us</a></li>
+        <li><a href="Contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <!-- Main Content -->
+  <div id="box">
+    <div class="about">
+      <h2>ABOUT US</h2>
+      <p>
+        Welcome to Business Solutions, your trusted IT partner in the heart of Pune. With over 7 years of experience in delivering cutting-edge solutions, we specialize in web development and software development, catering to a diverse range of industries and clients.
+        Our team comprises highly skilled professionals with expertise across multiple technologies, ensuring we provide innovative, tailored, and efficient solutions for every project.
+        From building dynamic websites and robust applications to creating end-to-end software solutions, we are committed to turning your ideas into reality.
+        At Business Solutions, we believe in fostering long-term relationships with our clients by delivering quality-driven results, staying ahead of technological trends, and ensuring customer satisfaction at every step.
+        Let us help you accelerate your digital transformation journey and achieve your business goals with precision and excellence.
+      </p>
+
+      <h2>WHY CHOOSE US?</h2>
+      <ul>
+        <li><strong>Proven Expertise:</strong> Over 7 years of experience in IT services.</li>
+        <li><strong>Commitment to Quality:</strong> Delivering robust, scalable, and innovative solutions.</li>
+        <li><strong>Client-Centric Approach:</strong> Tailored solutions designed to achieve your objectives.</li>
+        <li><strong>Innovation First:</strong> Always evolving with the latest in technology trends.</li>
+      </ul>
+
+      <div class="foot">
+        <h2>JOIN US IN BUILDING A FUTURE POWERED BY TECHNOLOGY. LET'S CREATE SOMETHING EXTRAORDINARY TOGETHER!</h2>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer id="footer">
+    <div class="footer-container">
+      <div class="footer-column">
+        <h4>CONTACT US</h4>
+        <p>Email: usawant140@gmail.com</p>
+        <p>Phone: +91-9876543210</p>
+        <p>Address: 123 Business Street, Pune, India</p>
+      </div>
+      <div class="footer-column">
+        <h4>GET UPDATED</h4>
+        <p>Blog</p>
+        <p>Facebook</p>
+        <p>Twitter</p>
+      </div>
+      <div class="footer-column copyright">
+        <p>&copy; Copyright 2025 All rights reserved</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

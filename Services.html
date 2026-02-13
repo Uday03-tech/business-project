@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Services</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: url(/Business/assets/bg-content.gif) repeat;
+      /* background: url(/assets/baground.jpg) repeat; */
+      font-family: Arial, sans-serif;
+    }
+
+    #header {
+      background-color: #062936;
+      padding: 50px 20px;
+      padding-left: 140px;
+    }
+
+    .container {
+      width: 1000px;
+      margin: -20px auto 0;
+    }
+
+    .mid-nav {
+      background-color: #dcdcdc;
+      padding: 0;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      border-top-left-radius: 8px;
+      border-bottom-left-radius: 8px;
+    }
+
+    .mid-nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .mid-nav li {
+      flex: 1;
+      text-align: center;
+    }
+
+    .mid-nav a {
+      display: block;
+      padding: 5px;
+      margin: 5px;
+      margin-right: 20px;
+      text-decoration: none;
+      color: #002d3d;
+      font-weight: 700;
+      border: 2px solid transparent;
+      border-radius: 8px;
+      transition: background-color 0.3s;
+    }
+
+    .mid-nav a:hover,
+    .mid-nav a.active {
+      background-color: #c5d6e0;
+    }
+
+    #box {
+      background-color: white;
+      width: 990px;
+      min-height: 650px;
+      margin: 20px auto 50px;
+      border-radius: 8px;
+      padding: 20px;
+    }
+
+    .cards {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 50px;
+      justify-content: space-evenly;
+    }
+
+    .card {
+      width: 380px;
+      border: 2px solid rgb(128, 126, 126);
+      border-radius: 10px;
+      padding: 15px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: contain;
+      border-radius: 8px;
+      background-color: #fff;
+    }
+
+    .card h2 {
+      font-size: 18px;
+      margin: 10px 0;
+      color: #062936;
+      text-align: center;
+    }
+
+    .card ul {
+      list-style-position: inside;
+      padding: 0;
+      margin: 0;
+    }
+
+    .card ul li {
+      font-size: 16px;
+      margin-bottom: 5px;
+      color: #333;
+      text-align: justify;
+    }
+
+    /* Footer section */
+    #footer {
+      background-color: #022c3d;
+      padding: 30px 0;
+      color: #ccc;
+      font-size: 14px;
+    }
+
+    .footer-container {
+      width: 960px;
+      margin: auto;
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .footer-column {
+      width: 30%;
+    }
+
+    .footer-column h4 {
+      color: #fff;
+      margin-bottom: 10px;
+    }
+
+    .footer-column p {
+      color: #ccc;
+      margin-bottom: 5px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header id="header">
+    <a href="#" id="logo"><img src="/Business/assets/logo.jpg" alt="LOGO" /></a>
+  </header>
+
+  <!-- Navigation -->
+  <div class="container">
+    <nav class="mid-nav">
+      <ul>
+        <li><a href="business.html">Home</a></li>
+        <li><a href="AboutUS.html">About us</a></li>
+        <li><a class="active" href="Services.html">Services</a></li>
+        <li><a href="ConnectWithUs.html">Connect With Us</a></li>
+        <li><a href="Contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <!-- Services Section -->
+  <div id="box">
+    <div class="cards">
+
+      <div class="card">
+        <img src="/Business/assets/webdev.png" alt="Web Development">
+        <h2>Web Development Services</h2>
+        <ul>
+          <li>Custom website design and development.</li>
+          <li>E-commerce solutions.</li>
+          <li>Content Management Systems (CMS).</li>
+          <li>Progressive Web Apps (PWAs).</li>
+          <li>Website maintenance and optimization.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <img src="/Business/assets/software.png" alt="Software Development">
+        <h2>Software Development Services</h2>
+        <ul>
+          <li>Custom software development.</li>
+          <li>Enterprise software solutions.</li>
+          <li>Desktop and mobile application development.</li>
+          <li>API development and integration.</li>
+          <li>Cloud-based software solutions.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <img src="/Business/assets/mobile.jpeg" alt="Mobile Apps">
+        <h2>Mobile App Development</h2>
+        <ul>
+          <li>Native app development (iOS, Android).</li>
+          <li>Cross-platform app development (Flutter, React Native).</li>
+          <li>App maintenance and upgrades.</li>
+          <li>UI/UX design for mobile apps.</li>
+          <li>Integration with backend systems and APIs.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <img src="/Business/assets/consulting.jpeg" alt="IT Consulting and Support">
+        <h2>IT Consulting and Support</h2>
+        <ul>
+          <li>Technology strategy and roadmap development.</li>
+          <li>Cloud computing solutions and migration services.</li>
+          <li>IT infrastructure setup and management.</li>
+          <li>Cybersecurity consulting and solutions.</li>
+          <li>Technical support and troubleshooting.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <img src="/Business/assets/SEo.jpeg" alt="Digital Marketing">
+        <h2>Digital Marketing</h2>
+        <ul>
+          <li>Search Engine Optimization (SEO).</li>
+          <li>Social media marketing and management.</li>
+          <li>Pay-per-click (PPC) advertising.</li>
+          <li>Email marketing campaigns.</li>
+          <li>Analytics and performance optimization.</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer id="footer">
+    <div class="footer-container">
+      <div class="footer-column">
+        <h4>CONTACT US</h4>
+        <p>Email: usawant140@gmail.com</p>
+        <p>Phone: +91-9876543210</p>
+        <p>Address: 123 Business Street, Pune, India</p>
+      </div>
+      <div class="footer-column">
+        <h4>GET UPDATED</h4>
+        <p>Blog</p>
+        <p>Facebook</p>
+        <p>Twitter</p>
+      </div>
+      <div class="footer-column copyright">
+        <p>&copy; Copyright 2025 All rights reserved</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

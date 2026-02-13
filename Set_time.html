@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Digital Clock</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 100px;
+      background: #f4f4f9;
+    }
+    #clock {
+      font-size: 48px;
+      font-weight: bold;
+      margin-bottom: 20px;
+      color: #333;
+    }
+    button {
+      padding: 10px 20px;
+      margin: 5px;
+      font-size: 16px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      background: #007bff;
+      color: white;
+    }
+    button:hover {
+      background: #0056b3;
+    }
+    button:disabled {
+      background: #999;
+      cursor: not-allowed;
+    }
+  </style>
+</head>
+<body>
+
+  <div id="clock">00:00:00</div>
+  <button id="startBtn">Start</button>
+  <button id="pauseBtn" disabled>Pause</button>
+  <button id="resetBtn" disabled>Reset</button>
+
+  <script>
+    let clockInterval = null;
+
+    function updateClock() {
+      const now = new Date();
+      let hours = String(now.getHours()).padStart(2, '0');
+      let minutes = String(now.getMinutes()).padStart(2, '0');
+      let seconds = String(now.getSeconds()).padStart(2, '0');
+      document.getElementById("clock").innerText = `${hours}:${minutes}:${seconds}`;
+    }
+
+    document.getElementById("startBtn").addEventListener("click", function() {
+      if (!clockInterval) {
+        updateClock(); // show immediately
+        clockInterval = setInterval(updateClock, 1000);
+        this.disabled = true;
+        document.getElementById("pauseBtn").disabled = false;
+        document.getElementById("resetBtn").disabled = false;
+      }
+    });
+
+    document.getElementById("pauseBtn").addEventListener("click", function() {
+      clearInterval(clockInterval);
+      clockInterval = null;
+      this.disabled = true;
+      document.getElementById("startBtn").disabled = false;
+    });
+
+    document.getElementById("resetBtn").addEventListener("click", function() {
+      clearInterval(clockInterval);
+      clockInterval = null;
+      document.getElementById("clock").innerText = "00:00:00";
+      document.getElementById("startBtn").disabled = false;
+      document.getElementById("pauseBtn").disabled = true;
+      this.disabled = true;
+    });
+  </script>
+
+</body>
+</html>
